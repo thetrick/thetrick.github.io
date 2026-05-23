@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todd G. Hetrick — Engineering Leader</title>
+<meta name="description" content="Todd G. Hetrick — engineering leader navigating a 25-year arc from enterprise systems to cloud to AI-era development. Based in Winston-Salem, NC.">
+<meta property="og:title" content="Todd G. Hetrick — Engineering Leader">
+<meta property="og:description" content="An engineering leader who has built through four technology paradigms — and is steering a team through the current one.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,400&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     EDIT YOUR CONTENT IN THE <script> "profile" OBJECT BELOW.
+     This stylesheet rarely needs touching. Colors live in :root.
+     ============================================================ */
+  :root{
+    --paper:#f3eee3;
+    --paper-2:#ece5d6;
+    --ink:#1c1814;
+    --ink-soft:#56504a;
+    --ink-faint:#8a8278;
+    --rust:#b14a28;
+    --rust-deep:#8f3a1f;
+    --line:#d6cdba;
+    --line-soft:#e2dac9;
+    --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Hanken Grotesk',sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    font-feature-settings:"ss01";
+    position:relative;
+    overflow-x:hidden;
+  }
+  /* grain + subtle paper warmth */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    opacity:0.04;mix-blend-mode:multiply;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(120% 80% at 80% -10%, rgba(177,74,40,0.06), transparent 55%),
+               radial-gradient(100% 60% at 0% 110%, rgba(28,24,20,0.05), transparent 60%);
+  }
+  .wrap{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:0 28px}
+
+  /* ---------- reveal animation ---------- */
+  .rv{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.rv{animation:none;opacity:1;transform:none}}
+
+  /* ---------- masthead ---------- */
+  header.mast{padding:88px 0 34px}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--rust);font-weight:500;margin-bottom:22px;
+    display:flex;gap:12px;align-items:center;
+  }
+  .eyebrow::after{content:"";height:1px;flex:1;background:var(--line);max-width:200px}
+  h1.name{
+    font-family:'Fraunces',serif;font-optical-sizing:auto;
+    font-weight:500;font-size:clamp(3.1rem,9vw,6.2rem);line-height:.95;
+    letter-spacing:-.02em;font-variation-settings:"SOFT" 0,"WONK" 0;
+  }
+  h1.name .last{font-style:italic;font-weight:400;color:var(--rust-deep)}
+  .role-line{
+    margin-top:26px;font-size:clamp(1.05rem,2.4vw,1.4rem);font-weight:500;
+    color:var(--ink);max-width:42ch;line-height:1.4;
+  }
+  .meta{
+    margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.04em;
+    color:var(--ink-soft);
+  }
+  .meta a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--line);
+    padding-bottom:1px;transition:color .25s,border-color .25s}
+  .meta a:hover{color:var(--rust);border-color:var(--rust)}
+
+  /* ---------- thesis / lede ---------- */
+  .thesis{padding:30px 0 64px;border-bottom:1px solid var(--line)}
+  .thesis p{
+    font-family:'Fraunces',serif;font-weight:300;font-optical-sizing:auto;
+    font-size:clamp(1.5rem,3.6vw,2.35rem);line-height:1.32;letter-spacing:-.01em;
+    color:var(--ink);max-width:24ch;
+  }
+  .thesis p .hl{color:var(--rust);font-style:italic;font-weight:400}
+  .thesis .sub{
+    font-family:'Hanken Grotesk',sans-serif;font-size:1.02rem;font-weight:400;
+    color:var(--ink-soft);max-width:60ch;margin-top:30px;line-height:1.65;
+  }
+
+  /* ---------- section scaffolding ---------- */
+  section{padding:70px 0;border-bottom:1px solid var(--line)}
+  .sec-head{
+    display:flex;align-items:baseline;gap:16px;margin-bottom:46px;
+  }
+  .sec-num{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--rust);font-weight:500}
+  .sec-title{
+    font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.5rem,3vw,2rem);
+    letter-spacing:-.01em;
+  }
+
+  /* ---------- timeline spine ---------- */
+  .era{position:relative;padding-left:0;margin-bottom:58px}
+  .era:last-child{margin-bottom:0}
+  .era-head{
+    display:grid;grid-template-columns:130px 1fr;gap:30px;align-items:start;margin-bottom:18px;
+  }
+  .era-years{
+    font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--rust);
+    font-weight:500;padding-top:9px;letter-spacing:.02em;white-space:nowrap;
+  }
+  .era-now{display:inline-block;margin-top:6px;font-size:10px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--paper);background:var(--rust);
+    padding:2px 8px;border-radius:2px}
+  .era-label{
+    font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.25rem,2.6vw,1.6rem);
+    line-height:1.2;letter-spacing:-.01em;
+  }
+  .era-blurb{
+    grid-column:2;color:var(--ink-soft);font-size:.98rem;margin-top:8px;max-width:54ch;line-height:1.6;
+  }
+  .roles{grid-column:2;margin-top:22px;border-left:2px solid var(--line);padding-left:26px;
+    display:flex;flex-direction:column;gap:2px}
+  .role{
+    padding:13px 14px 13px 0;position:relative;transition:padding-left .3s ease;
+    border-radius:4px;
+  }
+  .role::before{
+    content:"";position:absolute;left:-33px;top:20px;width:9px;height:9px;border-radius:50%;
+    background:var(--paper);border:2px solid var(--line);transition:border-color .3s,background .3s,transform .3s;
+  }
+  .role:hover{padding-left:10px}
+  .role:hover::before{border-color:var(--rust);background:var(--rust);transform:scale(1.25)}
+  .role:hover{background:linear-gradient(90deg,rgba(177,74,40,.05),transparent 70%)}
+  .role-title{font-weight:600;font-size:1.02rem;color:var(--ink)}
+  .role-org{color:var(--rust-deep);font-weight:500}
+  .role-when{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint);
+    margin-top:3px;letter-spacing:.02em}
+  .role-note{color:var(--ink-soft);font-size:.93rem;margin-top:7px;line-height:1.55;max-width:58ch}
+
+  /* ---------- capabilities ---------- */
+  .caps{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .cap{background:var(--paper);padding:28px 26px;transition:background .3s}
+  .cap:hover{background:var(--paper-2)}
+  .cap-k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--rust);font-weight:500}
+  .cap-h{font-family:'Fraunces',serif;font-weight:500;font-size:1.22rem;margin:10px 0 8px;letter-spacing:-.01em}
+  .cap-d{color:var(--ink-soft);font-size:.93rem;line-height:1.6}
+
+  /* ---------- credentials ---------- */
+  .creds{display:grid;grid-template-columns:1.1fr 1fr;gap:54px}
+  .cred-group h3{
+    font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink-faint);font-weight:500;margin-bottom:20px;
+    padding-bottom:10px;border-bottom:1px solid var(--line);
+  }
+  .cred{margin-bottom:20px}
+  .cred-h{font-family:'Fraunces',serif;font-weight:500;font-size:1.12rem;line-height:1.25}
+  .cred-s{color:var(--ink-soft);font-size:.92rem;margin-top:3px}
+  .cred-s .yr{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint)}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .badge{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink);
+    border:1px solid var(--line);padding:7px 13px;border-radius:3px;background:var(--paper);
+    transition:border-color .25s,color .25s}
+  .badge:hover{border-color:var(--rust);color:var(--rust)}
+
+  /* ---------- toolkit ribbon ---------- */
+  .stack{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);
+    background:var(--paper-2);padding:6px 12px;border-radius:3px;letter-spacing:.02em}
+
+  /* ---------- footer / contact ---------- */
+  footer{padding:78px 0 90px}
+  .foot-lede{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(1.4rem,3vw,2rem);
+    line-height:1.3;max-width:26ch;letter-spacing:-.01em}
+  .foot-lede .hl{color:var(--rust);font-style:italic;font-weight:400}
+  .foot-links{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+  .foot-links a{
+    font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.04em;
+    color:var(--ink);text-decoration:none;border:1px solid var(--ink);
+    padding:12px 20px;border-radius:3px;transition:all .25s;display:inline-flex;align-items:center;gap:9px;
+  }
+  .foot-links a:hover{background:var(--ink);color:var(--paper)}
+  .foot-links a.primary{background:var(--rust);border-color:var(--rust);color:var(--paper)}
+  .foot-links a.primary:hover{background:var(--rust-deep);border-color:var(--rust-deep)}
+  .colophon{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;letter-spacing:.03em}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:720px){
+    header.mast{padding:60px 0 26px}
+    .era-head{grid-template-columns:1fr;gap:4px}
+    .era-blurb,.roles{grid-column:1}
+    .era-years{padding-top:0}
+    .caps{grid-template-columns:1fr}
+    .creds{grid-template-columns:1fr;gap:40px}
+    section{padding:54px 0}
+  }
+  noscript .nojs{padding:40px 0;font-size:1rem;color:var(--ink-soft)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <noscript><div class="nojs"><h1 style="font-family:'Fraunces',serif">Todd G. Hetrick</h1><p>Engineering leader — Winston-Salem, NC. Please enable JavaScript, or find me on LinkedIn at /in/toddhetrick.</p></div></noscript>
+</div>
+
+<script>
+/* ================================================================
+   ░░  TODD — THIS IS THE ONLY BLOCK YOU EDIT TO UPDATE THE SITE  ░░
+   Change a title, add a role, swap a link — the whole page reflows.
+   The four "eras" are your brand thesis: a career across paradigms.
+   ================================================================ */
+const profile = {
+  firstName: "Todd G.",
+  lastName: "Hetrick",
+  eyebrow: "Engineering Leadership · Winston-Salem, NC",
+  // The headline positioning line (current role + what you do):
+  role: "I lead the engineering team building and automating SHI's cloud-managed services — and I'm steering that work through the shift to AI-assisted, agentic development.",
+  meta: [
+    { label: "Based in", value: "Winston-Salem, North Carolina" },
+    { label: "LinkedIn", value: "/in/toddhetrick", href: "https://www.linkedin.com/in/toddhetrick" },
+    { label: "GitHub", value: "@thetrick", href: "https://github.com/thetrick" }
+  ],
+
+  // The thesis — your single most distinctive claim:
+  thesisLines: [
+    "I've built software through ",
+    { hl: "four technology paradigms" },
+    " — and I'm leading a team through the fifth."
+  ],
+  thesisSub: "I started in 1998 converting mainframe programs to run on new platforms. Since then I've architected enterprise Microsoft systems, designed and managed cloud practices, and now lead engineers adopting AI-assisted and agentic development. The throughline isn't a single stack — it's the judgment to build well while the ground keeps moving, and to bring a team with me each time.",
+
+  // CAREER AS PARADIGM SHIFTS — the spine.
+  eras: [
+    {
+      years: "2022 — Present",
+      now: true,
+      label: "Engineering leadership in the AI era",
+      blurb: "Leading a team of engineers, developers, and architects building and automating SHI's cloud-managed services — while integrating AI-assisted and agentic development into how the work gets done.",
+      roles: [
+        { title:"Manager, Cloud Engineering", org:"SHI International Corp.", when:"Jan 2022 — Present",
+          note:"Lead engineering for SHI's managed-services platform; own the operational systems and automation behind it, and the team that builds them." }
+      ]
+    },
+    {
+      years: "2016 — 2022",
+      label: "Cloud & managed services",
+      blurb: "Moved from architecting individual solutions to standing up and running a cloud practice — offerings, standards, automation, and the operational backbone of a managed-services platform.",
+      roles: [
+        { title:"Corp Cloud MSP Platform Manager", org:"SHI International Corp.", when:"Jan 2020 — Mar 2022",
+          note:"Owned the design, development, and maintenance of the operational processes and systems behind SHI's managed-services platform." },
+        { title:"Senior Solutions Architect", org:"SHI International Corp.", when:"Sep 2018 — Jan 2020" },
+        { title:"Platform Automation Manager", org:"Inmar", when:"Apr 2018 — Sep 2018" },
+        { title:"Principal Solutions Architect", org:"SHI International Corp.", when:"Mar 2017 — Mar 2018",
+          note:"Represented SHI's Cloud Services Practice — built new offerings, set standards, and enabled professional-services and sales teams to deliver them." },
+        { title:"Director, Application Platform", org:"SHI International Corp.", when:"Feb 2016 — Mar 2017" }
+      ]
+    },
+    {
+      years: "2002 — 2016",
+      label: "Microsoft solutions architecture",
+      blurb: "Fourteen years architecting enterprise systems under Microsoft Gold Partner status — across manufacturing, logistics, insurance, and healthcare — while leading and mentoring consulting teams.",
+      roles: [
+        { title:"Solutions Architect", org:"Eastridge Technology, Inc.", when:"2002 — 2016",
+          note:"Architected product solutions across many industries on BizTalk, SharePoint, SQL Server, WCF, C#/REST, and Angular. Technical lead and mentor; delivered a keynote on BizTalk Server to the Piedmont Triad .NET User's Group." }
+      ]
+    },
+    {
+      years: "1998 — 2002",
+      label: "Enterprise conversion & the early web",
+      blurb: "Where it began — bridging legacy enterprise systems to new platforms, and building some of the first web-era line-of-business applications.",
+      roles: [
+        { title:"Lead Developer", org:"Beacon Technologies", when:"2000 — 2002",
+          note:"Built solutions across manufacturing, web commerce, and government on ASP/ASP.NET, COM+, and SQL Server; helped ship internal PM/time-tracking tools that were later packaged and sold." },
+        { title:"Consultant", org:"Keane, Inc.", when:"1998 — 2000",
+          note:"Helped design a methodology to convert RPG II programs to COBOL/390 and converted 380 programs for banking and manufacturing clients." }
+      ]
+    }
+  ],
+
+  // What you do now — present-tense competencies.
+  capabilities: [
+    { k:"Leadership", h:"Engineering team leadership", d:"Building, mentoring, and directing teams of engineers, developers, and architects — with the management craft to carry them through change." },
+    { k:"Architecture", h:"Cloud architecture, AWS & Azure", d:"Planning, designing, and automating cloud architectures and application stacks; well-architected reviews and migration strategy." },
+    { k:"Platform", h:"Automation & managed services", d:"The operational processes, tooling, and platforms that make managed services run reliably at scale." },
+    { k:"AI Engineering", h:"Agentic & AI-assisted development", d:"Folding agentic workflows, Claude Code, and MCP-based tooling into how a real engineering team ships software." },
+    { k:"Full-stack", h:"Software engineering", d:"Hands-on across .NET, React, and Python/PyData — close enough to the code to lead the people writing it." },
+    { k:"Data Science", h:"Applied data science", d:"Pursuing an M.S. in Data Science (Pitt): time-series, deep learning, and responsible-data-science practice." }
+  ],
+
+  // Toolkit ribbon
+  stack: [".NET / C#","React","Python / PyData","AWS","Azure","SQL Server","Claude Code","MCP","Agentic workflows","Git"],
+
+  // Credentials
+  certs: ["AWS Certified Developer","AWS Solutions Architect","AWS SysOps Administrator"],
+  leadership: ["Managing & Leading Developers","Leading Inclusive Teams","Unconscious Bias"],
+  education: [
+    { h:"M.S., Data Science", s:"University of Pittsburgh", yr:"Expected 2027" },
+    { h:"B.S., Computer Science", s:"High Point University", yr:"2002 — 2006" }
+  ],
+
+  // Footer
+  footLines: ["Not on the market — but always glad to ", { hl:"trade notes" }, " with good people."],
+  links: [
+    { label:"LinkedIn", href:"https://www.linkedin.com/in/toddhetrick", primary:true },
+    { label:"GitHub", href:"https://github.com/thetrick" }
+  ]
+};
+
+/* ---------- render ---------- */
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
+function lineToHTML(parts){return parts.map(p=>typeof p==="string"?p:`<span class="hl">${p.hl}</span>`).join("");}
+
+document.title = `${profile.firstName} ${profile.lastName} — Engineering Leader`;
+const app=document.getElementById("app");
+let delay=0; const D=()=>`style="animation-delay:${(delay+=0.06).toFixed(2)}s"`;
+
+/* masthead */
+app.innerHTML += `
+<header class="mast">
+  <div class="eyebrow rv" ${D()}>${profile.eyebrow}</div>
+  <h1 class="name rv" ${D()}>${profile.firstName} <span class="last">${profile.lastName}</span></h1>
+  <p class="role-line rv" ${D()}>${profile.role}</p>
+  <div class="meta rv" ${D()}>
+    ${profile.meta.map(m=>m.href?`<span>${m.label}: <a href="${m.href}" target="_blank" rel="noopener">${m.value}</a></span>`:`<span>${m.label}: ${m.value}</span>`).join("")}
+  </div>
+</header>`;
+
+/* thesis */
+app.innerHTML += `
+<div class="thesis">
+  <p class="rv" ${D()}>${lineToHTML(profile.thesisLines)}</p>
+  <p class="sub rv" ${D()}>${profile.thesisSub}</p>
+</div>`;
+
+/* ----- sections ----- */
+function section(num,title,inner){
+  return `<section><div class="sec-head rv" ${D()}><span class="sec-num">${num}</span><span class="sec-title">${title}</span></div>${inner}</section>`;
+}
+
+/* timeline */
+const eras = profile.eras.map(e=>`
+  <div class="era rv" ${D()}>
+    <div class="era-head">
+      <div class="era-years">${e.years}${e.now?'<br><span class="era-now">Now</span>':''}</div>
+      <div class="era-label">${e.label}</div>
+      ${e.blurb?`<div class="era-blurb">${e.blurb}</div>`:''}
+    </div>
+    <div class="roles">
+      ${e.roles.map(r=>`
+        <div class="role">
+          <div class="role-title">${r.title} <span class="role-org">· ${r.org}</span></div>
+          <div class="role-when">${r.when}</div>
+          ${r.note?`<div class="role-note">${r.note}</div>`:''}
+        </div>`).join("")}
+    </div>
+  </div>`).join("");
+app.innerHTML += section("01","A career across paradigms",eras);
+
+/* capabilities */
+const caps = `<div class="caps">${profile.capabilities.map(c=>`
+  <div class="cap rv" ${D()}>
+    <div class="cap-k">${c.k}</div>
+    <div class="cap-h">${c.h}</div>
+    <div class="cap-d">${c.d}</div>
+  </div>`).join("")}</div>
+  <div class="stack rv" ${D()} style="margin-top:30px">${profile.stack.map(s=>`<span class="chip">${s}</span>`).join("")}</div>`;
+app.innerHTML += section("02","What I do now",caps);
+
+/* credentials */
+const creds = `<div class="creds">
+  <div class="cred-group rv" ${D()}>
+    <h3>Education</h3>
+    ${profile.education.map(e=>`<div class="cred"><div class="cred-h">${e.h}</div><div class="cred-s">${e.s} · <span class="yr">${e.yr}</span></div></div>`).join("")}
+    <h3 style="margin-top:34px">Leadership Development</h3>
+    ${profile.leadership.map(l=>`<div class="cred"><div class="cred-h" style="font-size:1rem">${l}</div></div>`).join("")}
+  </div>
+  <div class="cred-group rv" ${D()}>
+    <h3>Certifications</h3>
+    <div class="badges">${profile.certs.map(c=>`<span class="badge">${c}</span>`).join("")}</div>
+  </div>
+</div>`;
+app.innerHTML += section("03","Credentials",creds);
+
+/* footer */
+app.innerHTML += `
+<footer>
+  <div class="foot-lede rv" ${D()}>${lineToHTML(profile.footLines)}</div>
+  <div class="foot-links rv" ${D()}>
+    ${profile.links.map(l=>`<a class="${l.primary?'primary':''}" href="${l.href}" target="_blank" rel="noopener">${l.label} →</a>`).join("")}
+  </div>
+  <div class="colophon rv" ${D()}>
+    <span>© ${new Date().getFullYear()} ${profile.firstName} ${profile.lastName}</span>
+    <span>Winston-Salem, NC</span>
+  </div>
+</footer>`;
+</script>
+</body>
+</html>
