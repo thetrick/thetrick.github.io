@@ -4,13 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Todd G. Hetrick — Engineering Leader</title>
-<meta name="description" content="Todd G. Hetrick — engineering leader navigating a 25-year arc from enterprise systems to cloud to AI-era development. Based in Winston-Salem, NC.">
+<meta name="description" content="Todd G. Hetrick — engineering leader whose career spans nearly three decades, from enterprise systems to cloud to AI-era development. Based in Winston-Salem, NC.">
 <meta property="og:title" content="Todd G. Hetrick — Engineering Leader">
-<meta property="og:description" content="An engineering leader who has built through four technology paradigms — and is steering a team through the current one.">
+<meta property="og:description" content="An engineering leader whose career spans several technology paradigms — from legacy enterprise systems to the AI era.">
 <meta property="og:type" content="profile">
+<meta property="og:url" content="https://toddghetrick.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Todd G. Hetrick — Engineering Leader">
+<meta name="twitter:description" content="An engineering leader whose career spans several technology paradigms — from legacy enterprise systems to the AI era.">
+<link rel="canonical" href="https://toddghetrick.com/">
+<meta name="theme-color" content="#f3eee3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,400&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" crossorigin>
 <style>
   /* ============================================================
      EDIT YOUR CONTENT IN THE <script> "profile" OBJECT BELOW.
@@ -21,7 +27,7 @@
     --paper-2:#ece5d6;
     --ink:#1c1814;
     --ink-soft:#56504a;
-    --ink-faint:#8a8278;
+    --ink-faint:#6f685e;
     --rust:#b14a28;
     --rust-deep:#8f3a1f;
     --line:#d6cdba;
@@ -159,6 +165,11 @@
   .cap-h{font-family:'Fraunces',serif;font-weight:500;font-size:1.22rem;margin:10px 0 8px;letter-spacing:-.01em}
   .cap-d{color:var(--ink-soft);font-size:.93rem;line-height:1.6}
 
+  /* ---------- toolkit ribbon ---------- */
+  .stack{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);
+    background:var(--paper-2);padding:6px 12px;border-radius:3px;letter-spacing:.02em}
+
   /* ---------- credentials ---------- */
   .creds{display:grid;grid-template-columns:1.1fr 1fr;gap:54px}
   .cred-group h3{
@@ -175,11 +186,6 @@
     border:1px solid var(--line);padding:7px 13px;border-radius:3px;background:var(--paper);
     transition:border-color .25s,color .25s}
   .badge:hover{border-color:var(--rust);color:var(--rust)}
-
-  /* ---------- toolkit ribbon ---------- */
-  .stack{display:flex;flex-wrap:wrap;gap:9px}
-  .chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);
-    background:var(--paper-2);padding:6px 12px;border-radius:3px;letter-spacing:.02em}
 
   /* ---------- footer / contact ---------- */
   footer{padding:78px 0 90px}
@@ -213,9 +219,9 @@
 </style>
 </head>
 <body>
-<div class="wrap" id="app">
+<main class="wrap" id="app">
   <noscript><div class="nojs"><h1 style="font-family:'Fraunces',serif">Todd G. Hetrick</h1><p>Engineering leader — Winston-Salem, NC. Please enable JavaScript, or find me on LinkedIn at /in/toddhetrick.</p></div></noscript>
-</div>
+</main>
 
 <script>
 /* ================================================================
@@ -228,7 +234,7 @@ const profile = {
   lastName: "Hetrick",
   eyebrow: "Engineering Leadership · Winston-Salem, NC",
   // The headline positioning line (current role + what you do):
-  role: "I lead the engineering team building and automating SHI's cloud-managed services — and I'm steering that work through the shift to AI-assisted, agentic development.",
+  role: "I lead the engineering team behind SHI's customer- and sales-enablement portal — and I'm steering that work through the shift to AI-assisted, agentic development.",
   meta: [
     { label: "Based in", value: "Winston-Salem, North Carolina" },
     { label: "LinkedIn", value: "/in/toddhetrick", href: "https://www.linkedin.com/in/toddhetrick" },
@@ -238,10 +244,10 @@ const profile = {
   // The thesis — your single most distinctive claim:
   thesisLines: [
     "I've built software through ",
-    { hl: "four technology paradigms" },
-    " — and I'm leading a team through the fifth."
+    { hl: "three technology paradigms" },
+    " — and now I'm leading a team through the fourth."
   ],
-  thesisSub: "I started in 1998 converting mainframe programs to run on new platforms. Since then I've architected enterprise Microsoft systems, designed and managed cloud practices, and now lead engineers adopting AI-assisted and agentic development. The throughline isn't a single stack — it's the judgment to build well while the ground keeps moving, and to bring a team with me each time.",
+  thesisSub: "I started in 1998 modernizing legacy enterprise code between systems. Since then I've architected enterprise Microsoft systems, designed and managed cloud practices, and now lead engineers adopting AI-assisted and agentic development. The throughline isn't a single stack — it's the judgment to build well while the ground keeps moving, and to bring a team with me each time.",
 
   // CAREER AS PARADIGM SHIFTS — the spine.
   eras: [
@@ -249,10 +255,10 @@ const profile = {
       years: "2022 — Present",
       now: true,
       label: "Engineering leadership in the AI era",
-      blurb: "Leading a team of engineers, developers, and architects building and automating SHI's cloud-managed services — while integrating AI-assisted and agentic development into how the work gets done.",
+      blurb: "Leading the team behind SHI's customer- and sales-enablement portal — while integrating AI-assisted and agentic development into how the work gets done.",
       roles: [
         { title:"Manager, Cloud Engineering", org:"SHI International Corp.", when:"Jan 2022 — Present",
-          note:"Lead engineering for SHI's managed-services platform; own the operational systems and automation behind it, and the team that builds them." }
+          note:"Lead the engineering team behind SHI's customer- and sales-enablement portal — the platform our clients and sellers use to engage managed services. A team of engineers, developers, and architects; I own the systems and automation behind it, and am currently driving its adoption of AI-assisted and agentic development." }
       ]
     },
     {
@@ -305,7 +311,6 @@ const profile = {
   stack: [".NET / C#","React","Python / PyData","AWS","Azure","SQL Server","Claude Code","MCP","Agentic workflows","Git"],
 
   // Credentials
-  certs: ["AWS Certified Developer","AWS Solutions Architect","AWS SysOps Administrator"],
   leadership: ["Managing & Leading Developers","Leading Inclusive Teams","Unconscious Bias"],
   education: [
     { h:"M.S., Data Science", s:"University of Pittsburgh", yr:"Expected 2027" },
@@ -324,7 +329,6 @@ const profile = {
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
 function lineToHTML(parts){return parts.map(p=>typeof p==="string"?p:`<span class="hl">${p.hl}</span>`).join("");}
 
-document.title = `${profile.firstName} ${profile.lastName} — Engineering Leader`;
 const app=document.getElementById("app");
 let delay=0; const D=()=>`style="animation-delay:${(delay+=0.06).toFixed(2)}s"`;
 
@@ -335,7 +339,7 @@ app.innerHTML += `
   <h1 class="name rv" ${D()}>${profile.firstName} <span class="last">${profile.lastName}</span></h1>
   <p class="role-line rv" ${D()}>${profile.role}</p>
   <div class="meta rv" ${D()}>
-    ${profile.meta.map(m=>m.href?`<span>${m.label}: <a href="${m.href}" target="_blank" rel="noopener">${m.value}</a></span>`:`<span>${m.label}: ${m.value}</span>`).join("")}
+    ${profile.meta.map(m=>m.href?`<span>${m.label}: <a href="${m.href}" target="_blank" rel="noopener noreferrer">${m.value}</a></span>`:`<span>${m.label}: ${m.value}</span>`).join("")}
   </div>
 </header>`;
 
@@ -348,7 +352,7 @@ app.innerHTML += `
 
 /* ----- sections ----- */
 function section(num,title,inner){
-  return `<section><div class="sec-head rv" ${D()}><span class="sec-num">${num}</span><span class="sec-title">${title}</span></div>${inner}</section>`;
+  return `<section aria-labelledby="sec-${num}"><div class="sec-head rv" ${D()}><span class="sec-num">${num}</span><h2 class="sec-title" id="sec-${num}">${title}</h2></div>${inner}</section>`;
 }
 
 /* timeline */
@@ -385,12 +389,10 @@ const creds = `<div class="creds">
   <div class="cred-group rv" ${D()}>
     <h3>Education</h3>
     ${profile.education.map(e=>`<div class="cred"><div class="cred-h">${e.h}</div><div class="cred-s">${e.s} · <span class="yr">${e.yr}</span></div></div>`).join("")}
-    <h3 style="margin-top:34px">Leadership Development</h3>
-    ${profile.leadership.map(l=>`<div class="cred"><div class="cred-h" style="font-size:1rem">${l}</div></div>`).join("")}
   </div>
   <div class="cred-group rv" ${D()}>
-    <h3>Certifications</h3>
-    <div class="badges">${profile.certs.map(c=>`<span class="badge">${c}</span>`).join("")}</div>
+    <h3>Leadership Development</h3>
+    ${profile.leadership.map(l=>`<div class="cred"><div class="cred-h" style="font-size:1rem">${l}</div></div>`).join("")}
   </div>
 </div>`;
 app.innerHTML += section("03","Credentials",creds);
@@ -400,7 +402,7 @@ app.innerHTML += `
 <footer>
   <div class="foot-lede rv" ${D()}>${lineToHTML(profile.footLines)}</div>
   <div class="foot-links rv" ${D()}>
-    ${profile.links.map(l=>`<a class="${l.primary?'primary':''}" href="${l.href}" target="_blank" rel="noopener">${l.label} →</a>`).join("")}
+    ${profile.links.map(l=>`<a class="${l.primary?'primary':''}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label} →</a>`).join("")}
   </div>
   <div class="colophon rv" ${D()}>
     <span>© ${new Date().getFullYear()} ${profile.firstName} ${profile.lastName}</span>
